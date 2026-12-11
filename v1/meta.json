@@ -1,14 +1,15 @@
 {
     "schema_version": 1,
-    "epoch": 2026121001,
-    "generated_at": 1796922499,
-    "generated_at_iso": "2026-12-10T17:08:19Z",
+    "epoch": 2026121101,
+    "generated_at": 1796952669,
+    "generated_at_iso": "2026-12-11T01:31:09Z",
     "key_id": "wcp-eco-ed25519-v1",
     "pubkey_hex": "c78efd053cfdafd5429599a73d170e301b26a4b00b9fc53daffa0e4f8880822b",
     "min_plugin_version": "0.0.1",
     "shard_count": 4096,
     "indexed_packages": 51783,
     "indexed_versions": 132010,
-    "shards_merkle_root_sha256": "f41b8393b63f9ed3c843d427e29c14b3daaac5b8c31e9edd8b9066eb260ff601",
+    "shards_merkle_root_sha256": "9558ec453c2fa94971eb13ebdcb792770170c50be077a36758d4a1d7101c315f",
+    "shard_index_sha256": "24d00a357411165397e04917baf768d64a85bed2f04bc07fd33484f8be44272e",
     "advisories_sha256": "f98a7e864479cf7c2022f93421a600af766c033b8dd8074d4d50d5531a418682"
 }
