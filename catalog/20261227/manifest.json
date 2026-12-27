@@ -1,0 +1,36 @@
+{
+  "schema": "webcare-public-behavior-v1",
+  "snapshot": "2026-12-27",
+  "status": "unsigned-preview",
+  "enforcement": false,
+  "source": "https://downloads.wordpress.org/",
+  "bundles": {
+    "plugin.ndjson.gz": {
+      "records": 25641,
+      "bytes": 1408509,
+      "sha256": "f6c80aab528be5e34b789e20a0291ef0d7300bd78809b77425a94ae6f6bf3afc",
+      "observations": {
+        "action": 25311,
+        "filter": 19347,
+        "cron": 4780,
+        "block": 2489,
+        "setting": 9637,
+        "widgets": 96,
+        "theme": 214
+      }
+    },
+    "theme.ndjson.gz": {
+      "records": 2253,
+      "bytes": 115865,
+      "sha256": "33f94a4e9d9224bb50383908f61d514dabaae7c05df683e38c30e6ff3ba391e0",
+      "observations": {
+        "action": 2251,
+        "filter": 1787,
+        "widgets": 1318,
+        "theme": 1857,
+        "cron": 244,
+        "setting": 96
+      }
+    }
+  }
+}
